@@ -2,5 +2,5 @@
 streamlit
 pypdf
 python-dotenv
-nest_asyncio
+nest_asyncio==1.6.0
 google-generativeai
